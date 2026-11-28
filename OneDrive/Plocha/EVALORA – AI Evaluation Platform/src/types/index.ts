@@ -14,6 +14,7 @@ export interface Model {
   costPerEval: number;
   status: "active" | "deprecated" | "beta";
   trend: number; // percentage change vs previous period
+  description?: string;
 }
 
 export interface Dataset {

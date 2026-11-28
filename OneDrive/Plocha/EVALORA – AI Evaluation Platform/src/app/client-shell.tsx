@@ -58,6 +58,7 @@ export default function ClientShell({
       arena: "/arena",
       runs: "/runs",
       datasets: "/datasets",
+      models: "/models",
       analytics: "/analytics",
       settings: "/settings",
     };

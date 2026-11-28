@@ -3,6 +3,7 @@
 import * as React from "react";
 import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
+import { Cpu } from "lucide-react";
 import { Avatar } from "@/components/ui/avatar";
 
 export interface SidebarProps {
@@ -20,6 +21,7 @@ const NAV_ITEMS = [
   { id: "arena", label: "Model Arena", href: "/arena", icon: <SparklesIcon />, shortcut: "⌘2" },
   { id: "runs", label: "Evaluation Runs", href: "/runs", icon: <PlayIcon />, shortcut: "⌘3" },
   { id: "datasets", label: "Datasets", href: "/datasets", icon: <DatabaseIcon />, shortcut: "⌘4" },
+  { id: "models", label: "Models", href: "/models", icon: <Cpu className="h-4 w-4" />, shortcut: "⌘5" },
   { id: "analytics", label: "Analytics", href: "/analytics", icon: <BarChart3Icon /> },
   { id: "settings", label: "Settings", href: "/settings", icon: <SettingsIcon /> },
 ];
